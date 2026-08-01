@@ -12,7 +12,7 @@ const vacationWorkouts = {
 
     ],
 
-    workout: [
+    nighttime: [
 
         "25 Pushups",
 
