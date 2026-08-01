@@ -1,15 +1,27 @@
 const vacationWorkouts = {
 
+    morning: [
+
+        "Stomach Vacuums (15 secs × 10)",
+
+        "90/90 Toe Taps (45 secs)",
+
+        "Dead Bugs (45 secs)",
+
+        "Plank (1 min)"
+
+    ],
 
     workout: [
 
-        "25 pushups",
+        "25 Pushups",
 
-        "In and outs (45 secs x 2)",
+        "15 Bulgarian Split Squats",
 
-        "Plank (1 min x 2)"
+        "45 Calf Raises",
+
+        "15 Pump Squats"
 
     ]
-
 
 };
